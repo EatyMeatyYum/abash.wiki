@@ -4,7 +4,7 @@ In no particular order
 
 Denizen Priority
  * View prios per area
- ** 'abash show prios here' works for current area
+   * 'abash show prios here' works for current area
  * Re-order prios
  * Remove denizens from prios
 
